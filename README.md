@@ -1,4 +1,4 @@
-# ❌⭕ Tic-Tac-Toe via Pull Requests
+# ❌⭕ Tic-Tac-Toe via Pull Requests Made for MIRAI Workshop on 1st Oct
 
 Welcome to the **PR-Powered Tic-Tac-Toe Game**! Play against an unbeatable Minimax AI bot directly using GitHub Pull Requests.
 
